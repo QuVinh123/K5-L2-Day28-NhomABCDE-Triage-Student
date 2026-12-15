@@ -20,6 +20,10 @@ Cả 8 mục đều có bằng chứng định lượng. Tôi đối chiếu cù
 | SNS – cảm biến | 3/8 | Cả hai bản đều bỏ sót 22/22 quan sát. Trong cung ±30° quanh hướng vật thể, 119/119 quan sát nhãn khác không có điểm, so với 29/403 ngoài cung. Đây là số lượt quan sát theo cửa sổ, có thể đếm lại một vật. |
 | PRC – quy trình | 2/8 | Cả hai đợt phát hiện dư nằm gần khoảng đứt. Tỷ lệ nhãn không ghép được trung bình theo frame vượt 90% trong từng đợt. Cần thử dịch thời gian để kiểm tra giả thuyết lệch đồng bộ. |
 
+## Đối chiếu toàn mẫu
+
+Tôi lập bản độc lập để so với báo cáo P2. Khi đổi từ ghép cùng thời điểm sang ghép nhãn với dự đoán muộn hơn một frame, 5 mục nghi PRC khôi phục 21/23 lượt. Bản này cần đối chiếu với JSON gốc của P2. Tôi cũng kiểm lại 12 thao tác sửa hướng, số liệu trong [báo cáo nhóm](group_report.md) và 5 trang trình chiếu.
+
 ## Phản biện 01–05 và điều đã học
 
 Tôi phân tích độc lập 3 mục đổi ID và 2 mục sai kích thước. Với đổi ID, tôi kiểm tra thời gian hai ID cùng tồn tại và số frame mất ghép trước khi đổi. Nếu hai ID cùng xuất hiện, gộp nhãn có thể làm mất một vật thể thật.

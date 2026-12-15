@@ -7,7 +7,7 @@
 ## Việc đã thực hiện
 
 1. **Tổng hợp báo cáo gửi đội mô hình ([report/team/group_report.md](group_report.md)):**
-   - Đối chiếu kết quả tái lập chỉ số v1/v2 từ P1 ([ket-qua/metrics_repro.md](../../ket-qua/metrics_repro.md)), cắt lát theo khoảng cách, class, mật độ LiDAR và thời gian ([ket-qua/slices.md](../../ket-qua/slices.md)), kết quả phân loại 40 episode từ P2 và P5, cùng `12/30` thao tác sửa nhãn `set_yaw` từ P3 ([ket-qua/fixes.csv](../../ket-qua/fixes.csv)).
+   - Đối chiếu kết quả tái lập chỉ số v1/v2 từ P1 ([ket-qua/metrics_repro.md](../../ket-qua/metrics_repro.md)), cắt lát theo khoảng cách, class, mật độ LiDAR và thời gian ([ket-qua/slices.md](../../ket-qua/slices.md)), kết quả phân loại 40 episode từ P2 và P5, cùng `12/30` thao tác sửa nhãn `set_yaw` từ P3 (`ket-qua/fixes.csv` trong hồ sơ nội bộ).
    - Tính và kiểm chứng **Recall có trọng số theo class** (`Class 1–3` trọng số `1`; `Class 4–5` trọng số `2`): v1 đạt `83,5% (7231/8658)`, v2 tụt xuống `78,1% (6762/8658)` (`−5,4` điểm %, rộng hơn mức `−3,6` điểm % của recall thường), kèm báo cáo IDSW riêng (`49 → 94`).
    - Trình bày rõ **giới hạn suy luận** khi quy phần giảm recall từ mẫu 40 episode (mẫu ưu tiên lỗi cấu trúc, không đại diện ngẫu nhiên cho 1.009 episode) và minh bạch điểm lệch 1 mục ở phần `01–08` giữa P1 (`6 MDL, 1 LBL, 1 SNS`) và P2 (`7 MDL, 1 LBL`) để rà lại khi P5 hợp nhất nhánh.
 2. **Xây dựng bảng quyết định ([ket-qua/decision.md](../../ket-qua/decision.md)):**

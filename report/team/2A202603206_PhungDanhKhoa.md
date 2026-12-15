@@ -11,7 +11,7 @@ Dùng mã ABCDE theo báo cáo P1. Mẫu 40 episode do evalkit sinh trùng cả 
 
 Đã duyệt 5 nhận định độc lập cho mục 25–29 để phản biện P4. Cả 5 đều là lỗi bỏ sót. Có 4/5 mục có trung vị dưới 5 điểm LiDAR trong hộp và 2/5 mục gần khoảng đứt dữ liệu. Hai nhóm có thể trùng nhau. Cần so số điểm trước và sau khoảng đứt, đồng thời đếm các track khác bị lỗi cùng lúc để phân biệt tín hiệu thưa với lỗi quy trình. Chưa nhận kết quả của P4 để đối chiếu.
 
-**T5.** [Bản sửa nhãn đã duyệt](../../ket-qua/fixes.csv) gồm 12/30 thao tác, đều là `set_yaw` trên 12 track khác nhau. Bộ lọc xét ba frame liên tiếp cùng class, không đi qua khoảng đứt, mỗi hộp có ít nhất 5 điểm LiDAR. Góc ở giữa lệch trên 163° so với cả hai bên trong khi hai hướng lân cận lệch dưới 12°. Đảo hướng π radian giữ nguyên vùng phủ của hộp. Không dùng hướng dự đoán v2 để chọn góc sửa.
+**T5.** Bản sửa nhãn đã duyệt trong hồ sơ nội bộ gồm 12/30 thao tác, đều là `set_yaw` trên 12 track khác nhau. Bộ lọc xét ba frame liên tiếp cùng class, không đi qua khoảng đứt, mỗi hộp có ít nhất 5 điểm LiDAR. Góc ở giữa lệch trên 163° so với cả hai bên trong khi hai hướng lân cận lệch dưới 12°. Đảo hướng π radian giữ nguyên vùng phủ của hộp. Không dùng hướng dự đoán v2 để chọn góc sửa.
 
 Bộ kiểm tra của giao diện chấp nhận 12/12 dòng. Không có thao tác tách hay gộp làm thay đổi ID. Số điểm trong hộp chỉ xác nhận có tín hiệu tại vị trí đó. Một hộp quay 180° vẫn phủ cùng tập điểm, nên phải xét thêm hướng ở các frame lân cận. Chưa có điểm cải thiện sau sửa.
 
