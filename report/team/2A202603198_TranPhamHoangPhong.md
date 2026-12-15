@@ -1,6 +1,6 @@
 # Báo cáo cá nhân · Day 28
 
-- **MSSV:** *(điền MSSV nếu có trước khi khóa nộp)*
+- **MSSV:** 2A202603198
 - **Họ và tên:** Trần Phạm Hoàng Phong (`@phonghoang30082004`)
 - **Mã nhóm và vai trò:** `ABCDE` (`NhomABCDE`, lớp `K5-L2`) · **P4 – Trưởng báo cáo** (nhánh `feat/p4-phong-slide-report`, phụ trách chặng T6)
 
