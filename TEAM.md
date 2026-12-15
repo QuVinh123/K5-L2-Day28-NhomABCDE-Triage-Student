@@ -1,7 +1,7 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm ABCDE
+- Mã nhóm dùng cho evalkit và giao diện `ABCDE`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
