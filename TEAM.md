@@ -9,7 +9,7 @@ Các mốc tính từ lúc bắt đầu lab. Tệp kết quả nằm trong `ket-
 | Vai trò | GitHub | Việc cần bàn giao |
 | --- | --- | --- |
 | P1 · Đánh giá | @NEITP | **Phút 30** — Chạy `evalkit` cho v1 và v2, ghi số gộp và từng sequence vào `metrics_repro.md`. **Phút 45** — Gửi P4 `slices.md` với ít nhất 4 lát, mỗi ô có tử số và mẫu số. |
-| P2 · Phân loại | @nguyencongquy | **Phút 45** — Chuẩn bị `sample40.json` theo mã đã chốt và đối chiếu với giao diện. **Phút 90** — Hợp nhất `triage.json`, xử lý mục trùng, kiểm 40/40 mục có bằng chứng bằng số và gửi cả hai tệp qua kênh nội bộ của coach. |
+| P2 · Phân loại | @nguyencongquy | **Phút 45** — Chạy `python -m evalkit --sample MA_NHOM` (thay `MA_NHOM` bằng mã đã chốt) để tạo `sample40.json` và đối chiếu với giao diện. **Phút 90** — Hợp nhất `triage.json`, xử lý mục trùng, kiểm 40/40 mục có bằng chứng bằng số và gửi cả hai tệp qua kênh nội bộ của coach. |
 | P3 · Sửa nhãn | @phungdanhkhoa | **Trước phút 110** — Nhận kết quả từ P2, kiểm bằng chứng LiDAR cho từng thao tác trong `fixes.csv` (tối đa 30). Rà lại ID sau khi tách/gộp track, xử lý hết lỗi và giao P5 bản cuối. |
 | P4 · Báo cáo | @phonghoang30082004 | **Trước phút 135** — Tổng hợp số liệu từ P1–P3 vào `report/team/group_report.md`, ghi quyết định cho v2 và bộ nhãn kèm căn cứ trong `decision.md`. Hoàn thiện `present.pdf` gồm 5 slide và điều phối phần trình bày. |
 | P5 · Lead và điều phối | @QuVinh123 | **Phút 10** — Chốt vai, mã nhóm và kiểm tra thiết lập. Xác nhận nơi nộp và quyền đọc của coach. **Phút 110** — Kiểm và nộp bản sửa một lần với tag `fixes-d28`. **Phút 135** — Kiểm hồ sơ nhóm và 5 báo cáo cá nhân, đẩy nhánh nộp và tag `nop-d28`. |
