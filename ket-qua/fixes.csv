@@ -1,0 +1,13 @@
+op,seq,track,a1,a2,a3,a4
+set_yaw,sequence_01,1271,27,-0.0129927,,
+set_yaw,sequence_01,1293,27,-1.5368927,,
+set_yaw,sequence_01,1322,34,1.5716073,,
+set_yaw,sequence_02,1105,11,-1.5910927,,
+set_yaw,sequence_02,1128,4,1.5550073,,
+set_yaw,sequence_02,1156,8,-1.6425927,,
+set_yaw,sequence_02,1172,8,1.4879073,,
+set_yaw,sequence_02,1181,20,1.5544073,,
+set_yaw,sequence_03,1157,13,-1.5329927,,
+set_yaw,sequence_03,1347,44,-1.5204927,,
+set_yaw,sequence_03,1377,55,1.5739073,,
+set_yaw,sequence_05,1250,14,1.5086073,,
