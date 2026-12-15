@@ -59,11 +59,11 @@ Tổng hợp 12 khoảng đứt `ego=null` ở 4 sequence (`seq01`: không có; 
 
 1. **Cụm lỗi `PRC` điển hình ngay sau khoảng đứt — `sequence_03`, `f22–30` (9 frame liên tiếp sau `gap f21`):**
    - Trước và ngay tại `f21`, recall bình thường (`f20: v1 95,8% [46/48], v2 83,3% [40/48]`; `f21: v1 96,2% [51/53], v2 90,6% [48/53]`).
-   - Sang `f22–30`, recall của **cả v1 và v2 cùng sụp xuống `7,6% (9/118)`** (riêng `f22` chỉ còn `5,7% [2/35]`, `f23` còn `4,2% [1/24]`) đồng thời bùng nổ FP ngang số GT (`f22: 33 miss + 34 fp`; `f23: 23 miss + 29 fp`). Chỉ riêng 9 frame này tạo ra **`130/137` (`94,9%`) tổng FP của `seq03` ở v1** và **`126/144` (`87,5%`) ở v2** (cũng là lý do duy nhất kéo Precision `seq03` xuống `85–86%`).
-   - **Kiểm chứng dịch khung thời gian:** khi khớp hộp nhãn `L[f]` với dự đoán `P[f+1]` trên đoạn `f22–30`, tỷ lệ khớp vọt từ `10/118 (8,5%)` lên **`109/118 (92,4%)`** (`f24–30` khớp `100%`: `16/16, 10/10, 6/6, 5/5, 5/5, 6/6, 11/11`), rồi tự trở về khớp `f+0` tại `f31` (`11/11`). Đây là dấu hiệu rõ ràng của **lỗi quy trình lệch 1 frame (`PRC`) sau khoảng đứt `f21`**, tác động như nhau lên cả v1 và v2.
+   - Sang `f22–30`, recall của **cả v1 và v2 cùng sụp xuống `7,6% (9/118)`** (riêng `f22` chỉ còn `5,7% [2/35]`, `f23` còn `4,2% [1/24]`) đồng thời bùng nổ FP ngang số GT (`f22: 33 miss + 34 fp`; `f23: 23 miss + 29 fp`). Chỉ riêng 9 frame này tạo ra **`130/137` (`94,9%`) tổng FP của `seq03` ở v1** và **`126/144` (`87,5%`) ở v2** (là nguyên nhân chính kéo Precision `seq03` xuống `85–86%`).
+   - **Kiểm chứng dịch thời gian.** Trên cùng 118 hộp nhãn ở f22–30, khớp L[f] với P[f] cho 9/118 (7,6%) ở cả hai bản. Dùng P[f+1] cho 110/118 (93,2%) ở v1 và 109/118 (92,4%) ở v2. Cần kiểm tra timestamp sau khoảng đứt f21 để xác nhận giả thuyết lệch đồng bộ (PRC).
    - Lưu ý: nếu nhìn toàn cục 12 khoảng đứt gộp chung (`89,9% → 85,7%`), tín hiệu `PRC` của `seq03 f22–30` bị pha loãng bởi 11 khoảng đứt còn lại (nơi recall vẫn giữ `82%–100%`). Do đó phải soi từng khoảng đứt theo chuỗi thời gian, không chỉ đọc trung bình gộp.
 
-2. **Bốn cụm lỗi `SNS` (mất điểm LiDAR đồng loạt trên nhiều track, không gắn trực tiếp với khoảng đứt, ảnh hưởng giống hệt v1 & v2):**
+2. **Bốn cụm lỗi `SNS` (mất điểm LiDAR đồng loạt trên nhiều track, không gắn trực tiếp với khoảng đứt, ảnh hưởng cả hai bản với mức độ khác nhau):**
    - `sequence_03`, `f46–50`: recall v1 và v2 cùng tụt về **`35,1% (34/97)`**; `67/97 (69,1%)` hộp nhãn có `0` điểm LiDAR (đến `f51` phục hồi `0/18` hộp `0` điểm, recall bật lại `83,3% [15/18]`).
    - `sequence_04`, `f10–12`: recall v1 và v2 cùng tụt về **`44,6% (33/74)`**, `0` FP; `40/74 (54,1%)` hộp có `0` điểm LiDAR (sau khi `f9` chỉ có `1/25` hộp `0` điểm).
    - `sequence_04`, `f19–24`: recall `57,4% (171/298)` ở v1 và `53,7% (160/298)` ở v2; `126/298 (42,3%)` hộp có `0` điểm (đỉnh `f24`: `28/52` hộp `0` điểm, tập trung cung góc `+12°..+112°`), rồi sang `f25` bật lại `96,9% (31/32)` với `0` hộp `< 8` điểm.
